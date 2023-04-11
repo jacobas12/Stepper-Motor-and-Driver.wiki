@@ -1,2 +1,2 @@
 Welcome to the Stepper-Motor-and-Driver wiki!
-Please go to the code page of the github to find my midterm.c file, a readme file, and pictures of my wiring.  Also, I added the same midterm.c code in a code page of the Wiki, as well a page with a youtube video of my demo working on the Wiki page as well.
+Please go to the code page of the github to find my midterm.c file, a readme file, and pictures of my wiring.  Also, I added the same midterm.c code in a code page of the Wiki, and a page with a youtube video of my demo working on the Wiki page as well.
